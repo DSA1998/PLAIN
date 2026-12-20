@@ -1,0 +1,2 @@
+# PLAIN
+Common Chess Engine
