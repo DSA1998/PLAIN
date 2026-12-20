@@ -1,7 +1,5 @@
 # Overview
 An open-source chess engine in development that uses an NNUE neural network much like other modern engines. 
-# neural
-Plain 1 (s1c) NNUE: HalfKAv2_hm, 22,528 inputs → feature transformer 512×2 (int16, incremental and lazy updates, AVX2) → SCReLU → 1024 → 1 output (linear, no hidden layer) → eval ×400. Trained from scratch with QAT on 130M self-play positions; net size 22 MB.
 ---
 
 ## Plain 1 vs Stash 33
