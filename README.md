@@ -17,6 +17,5 @@ An open-source chess engine in development that uses an NNUE neural network much
 - **Result:** +250 ±29 Elo vs Stash 33 (95%), 0 crashes / time losses
 
 
-Only AVX2 + BMI2 builds are released because I'm lazy
 GPL-3.0
 <sub>supported by Claude
