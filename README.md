@@ -1,5 +1,5 @@
 # Overview
-An open-source chess engine in development that uses an NNUE neural network much like other modern engines. 
+An open-source chess engine in development that uses an NNUE neural network much like other modern engines. I hope to see it on the CCRL rating list one day
 ---
 
 ## Plain 1 vs Stash 33
@@ -16,6 +16,7 @@ An open-source chess engine in development that uses an NNUE neural network much
 - **Builds:** native Linux, AVX2/BMI2 (Stash: PGO)
 - **Result:** +250 ±29 Elo vs Stash 33 (95%), 0 crashes / time losses
 
-I hope to see it on the CCRL rating list one day
-GPL-3.0
+---
+License: GPL-3.0
+---
 <sub>supported by Claude
