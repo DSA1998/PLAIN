@@ -1,22 +1,30 @@
-# Overview
-An open-source chess engine in development that uses an NNUE neural network much like other modern engines. I hope to see it on the CCRL rating list one day
----
+# Plain
 
-## Plain 1 vs Stash 33
+A common UCI chess engine powered by an NNUE neural network.
+## Overview
 
-| Engine | Elo | Games | W-D-L | Score |
-|---|---|---|---|---|
-| **Plain 1** | **3520 ±29** | 506 | 360-105-46 (Plain 1 view) | 80.8% |
-| Stash 33 | 3270 (anchor) | 506 | | |
+Plain is a open-source chess engine. It analyzes chess positions and
+searches for the best moves, using an efficiently updatable neural network
+(NNUE) for evaluation.
 
-- **TC:** 20s+0.2s, 1 thread, Hash 64MB, Move Overhead 20ms
-- **Hardware:** GCP T2D (AMD EPYC 7B13, BMI2), 24 cores, concurrency 15+7
-- **Runner:** fastchess 1.8.3-alpha, paired openings (`gaia8.epd`)
-- **Adjudication:** draw after move 40 (8 moves within ±10cp), resign at ±700cp (4 moves)
-- **Builds:** native Linux, AVX2/BMI2 (Stash: PGO)
-- **Result:** +250 ±29 Elo vs Stash 33 (95%), 0 crashes / time losses
+## Files
 
----
+- `LICENSE` – the GNU General Public License v3
+- `src/` – the complete source code
+- `*.nnue` – the neural network file (already embedded in the release binaries)
+## Builds
+
+Release binaries are provided for several CPU targets, listed from newest to oldest:
+
+1. `avx512-vnni`
+2. `avx512`
+3. `bmi2` (AVX2 + BMI2)
+4. `avx2`
+5. `sse41`
+
+If you Not sure which one to download Start from the top of the list and try each
+build in order. Use the first one that runs on your computer
+
 License: GPL-3.0
 ---
 <sub>supported by Claude
